@@ -8,7 +8,7 @@ Navegue:
 * [Quadro Kanban](4) 
 * [Fluxo de uma tarefa](5)
 * [Ideias Para o Futuro](6)
-* [Atas Reuniões](Atas Reuniões)
+* [Atas Reuniões](https://github.com/rafael-ventura/cumes-brasil/wiki/Atas-Reuni%C3%B5es)
 
 ***
 
