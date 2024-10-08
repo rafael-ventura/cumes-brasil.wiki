@@ -14,6 +14,7 @@ Navegue:
 > Essas páginas ainda precisam ser criadas, após criar uma, pegue o link dela e referencia aqui embaixo, substituindo o número pelo link
 > * [Fluxo de uma tarefa](Fluxo-de-uma-tarefa) 
 > * [Quadro Kanban](4) 
+> * [Funcionalidades](8)
 
 ***
 
