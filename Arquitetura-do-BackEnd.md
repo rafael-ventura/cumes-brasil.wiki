@@ -10,27 +10,28 @@ Clean Architecture é uma abordagem de design de software que enfatiza a separa�
 
 A implementação da Clean Architecture no nosso projeto segue a seguinte estrutura de pastas:
 
-backend
-│
-├── 📌 Application/
-│ ├── 💼 Services/
-│ └── # Lógica de aplicação e orquestração do fluxo de dados.
-│
-├── 📘 Domain/
-  │ ├── 🧬 Entities/
-│ └── # Entidades centrais, contratos de repositórios e regras de negócio.
-│
-├── 🛠️ Infrastructure/
-│ ├── 📚 Repositories/
-│ └── # Implementação de repositórios, acesso a dados e serviços externos.
-│
-├── 🧪 Tests/
-│ └── # Testes unitários e de integração para validar a aplicação.
-│
-└── 🌐 WebAPI/
-├── 🎮 Controllers/
-├── 🛣️ Routes/
-└── # Ponto de entrada da aplicação, controladores e mapeamento de rotas.
+#### 📌 Application/ 💼 Services/ 
+> Lógica de aplicação e orquestração do fluxo de dados.
+
+***
+
+#### 📘 Domain/ 🧬 Entities/ 
+> Entidades centrais, contratos de repositórios e regras de negócio.
+
+***
+
+#### 🛠️ Infrastructure/ 📚 Repositories/ 
+> Implementação de repositórios, acesso a dados e serviços externos.
+
+***
+
+#### 🌐 WebAPI/ 🎮 Controllers/ 
+> Controladores, camada q comunica c o frontend
+
+#### 🌐 WebAPI/ 🛣️ Routes/ 
+> Camada que organiza as rotas e caminhos dos endpoints
+
+***
 
 
 ## 📖 Descrição Detalhada das Camadas
