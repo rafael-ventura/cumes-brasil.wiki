@@ -5,13 +5,14 @@ Navegue:
 
 * [Ideias Para o Futuro](https://github.com/rafael-ventura/cumes-brasil/wiki/Ideias-Para-o-Futuro)
 * [Atas Reuniões](https://github.com/rafael-ventura/cumes-brasil/wiki/Atas-Reuni%C3%B5es)
+> * [Como Rodar o Projeto](Como-Rodar-o-Projeto) TOTALMENTE DESATUALIZADO
+> * [Arquitetura do FrontEnd](https://github.com/rafael-ventura/cumes-brasil/wiki/Arquitetura-do-FrontEnd)
+> * [Arquitetura do BackEnd](Arquitetura-do-BackEnd) 
+
 
 > [!WARNING]
 > Essas páginas ainda precisam ser criadas, após criar uma, pegue o link dela e referencia aqui embaixo, substituindo o número pelo link
-> * [Fluxo de uma tarefa](5) 
-> * [Como Rodar o Projeto](Como-Rodar-o-Projeto) 
-> * [Arquitetura do FrontEnd](https://github.com/rafael-ventura/cumes-brasil/wiki/Arquitetura-do-FrontEnd)
-> * [Arquitetura do BackEnd](Arquitetura-do-BackEnd) 
+> * [Fluxo de uma tarefa](Fluxo-de-uma-tarefa) 
 > * [Quadro Kanban](4) 
 
 ***
