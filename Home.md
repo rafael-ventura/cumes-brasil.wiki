@@ -7,7 +7,7 @@ Navegue:
 * [Arquitetura do BackEnd](3)
 * [Quadro Kanban](4) 
 * [Fluxo de uma tarefa](5)
-* [Ideias Para o Futuro](6)
+* [Ideias Para o Futuro](https://github.com/rafael-ventura/cumes-brasil/wiki/Ideias-Para-o-Futuro)
 * [Atas Reuniões](https://github.com/rafael-ventura/cumes-brasil/wiki/Atas-Reuni%C3%B5es)
 
 ***
