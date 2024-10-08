@@ -13,7 +13,7 @@ Navegue:
 > [!WARNING]
 > Essas páginas ainda precisam ser criadas, após criar uma, pegue o link dela e referencia aqui embaixo, substituindo o número pelo link
 > * [Fluxo de uma tarefa](Fluxo-de-uma-tarefa) 
-> * [Quadro Kanban](Quadro-Kanban) 
+> * [Quadro Kanban](https://github.com/users/rafael-ventura/projects/1/views/1) 
 > * [Funcionalidades](8)
 
 ***
