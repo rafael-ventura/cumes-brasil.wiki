@@ -9,7 +9,7 @@ Navegue:
 > [!WARNING]
 > Essas páginas ainda precisam ser criadas, após criar uma, pegue o link dela e referencia aqui embaixo, substituindo o número pelo link
 > * [Fluxo de uma tarefa](5) 
-> * [Como Rodar o Projeto](como_rodar_o_projeto) 
+> * [Como Rodar o Projeto](Como_Rodar_O_Projeto) 
 > * [Arquitetura do FrontEnd](https://github.com/rafael-ventura/cumes-brasil/wiki/Arquitetura-do-FrontEnd)
 > * [Arquitetura do BackEnd](Arquitetura-do-BackEnd) 
 > * [Quadro Kanban](4) 
