@@ -1,2 +1,7 @@
 - Adicionar Imagem a montanha.
 - Adicionar localização geográfica/maps as vias, faces e montanhas.
+- Adicionar classificação do tipo de via (ex: Esportiva, Clássica, Boulder...)
+- Permitir integração com o google maps ou o open street maps para marcar áreas baseado na nossa base de dados
+- Extrair croquiteca do Bugim
+- Extrair escaladas.com.br
+- Permitir que usuários adicionem outros usuários nas suas escaladas
