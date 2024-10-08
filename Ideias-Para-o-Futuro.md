@@ -1,0 +1,2 @@
+- Adicionar Imagem a montanha.
+- Adicionar localização geográfica/maps as vias, faces e montanhas.
