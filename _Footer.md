@@ -1,3 +1,1 @@
-:alien:
-                                                                 TRUST NO ONE 
-:alien:
+**WEEKLY** : TODA SEGUNDA - **20 HORAS**
