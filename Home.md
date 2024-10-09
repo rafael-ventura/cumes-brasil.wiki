@@ -8,12 +8,11 @@ Navegue:
 * [Como Rodar o Projeto](Como-Rodar-o-Projeto) TOTALMENTE DESATUALIZADO
 * [Arquitetura do FrontEnd](https://github.com/rafael-ventura/cumes-brasil/wiki/Arquitetura-do-FrontEnd)
 * [Arquitetura do BackEnd](Arquitetura-do-BackEnd) 
-
+* [Quadro Kanban](https://github.com/users/rafael-ventura/projects/1/views/1) 
 
 > [!WARNING]
 > Essas páginas ainda precisam ser criadas, após criar uma, pegue o link dela e referencia aqui embaixo, substituindo o número pelo link
 > * [Fluxo de uma tarefa](Fluxo-de-uma-tarefa) 
-> * [Quadro Kanban](https://github.com/users/rafael-ventura/projects/1/views/1) 
 > * [Funcionalidades](8)
 
 ***
