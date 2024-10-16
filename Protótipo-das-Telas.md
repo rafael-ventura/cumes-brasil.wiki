@@ -11,14 +11,15 @@
 ### Mapeamento das Telas:
 
 - [ ] Tela Home 
-- [ ] Tela de Busca
+- [x] Tela de Busca
 - [ ] Tela de ViaDetalhada
-- [ ] Modal de 
+- [ ] Modal de Registrar Escalada
 - [ ] Tela de Minhas Coleções
-- [ ] Tela de Perfil
+- [x] Tela de Perfil
 - [ ] Tela de Editar Perfil
 - [ ] Tela de Login
 - [ ] Tela de Cadastro
 - [ ] Tela de Adicionar Via através da Minha Coleção
 - [ ] Tela de Adicionar Via através da Via Detalhada
+- [x] Tela de Minhas Escaladas
 
