@@ -1,4 +1,4 @@
-# Login do Usuario com Gmail
+## Aqui são narradas os passos usados para se obter os tokens de acesso.
 
 ### **Ativar a API Gmail**
    1. No painel de navegação à esquerda, vá para **APIs & Services > Library** (Biblioteca).
