@@ -4,7 +4,7 @@ São usados para duas finalidades:
  - Construir o acesso de usuários através das contas Gmail
 > - [Login do Usuário com Google API](Login-do-Usuario-com-Gmail)
  - Enviar email aos usuários no fluxo de "Esqueci a Senha"
-> - [Esqueci a Senha com Gmail API](Esqueci-a Senha-com-Gmail)
+> - [Esqueci a Senha com Gmail API](Esqueci-a-Senha-com-Gmail)
 
 Para uso de ambos foi necessário:
 
