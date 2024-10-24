@@ -11,6 +11,7 @@ Navegue:
 * [Arquitetura do BackEnd](Arquitetura-do-BackEnd) 
 * [Quadro Kanban](https://github.com/users/rafael-ventura/projects/1/views/1) 
 * [Como Rodar o Projeto no Celular em Modo de Desenvolvimento](Como-Rodar-o-Projeto-no-Celular-em-Modo-de-Desenvolvimento)
+* [Usando Google OAuth2](Google-OAuth2)
 * [Acessos ](https://github.com/rafael-ventura/cumes-brasil/wiki/Acessos)
 
 > [!WARNING]
