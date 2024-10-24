@@ -1,7 +1,7 @@
 ## Aqui são narrados os passos para se obter as credenciais de acesso para o uso do `authenticateWithGoogle`
 
-Verificar se há como usar uma única credencial para fazer ambos os fluxos de "[Esqueci a senha](Esqueci-a-Senha-com-Gmail)" e "Logins dos Usuários"
-Nas primeiras partes desse passo a passo são bem parecidas com o serviço de "[Esqueci a senha](Esqueci-a-Senha-com-Gmail)"
+- Verificar se há como usar uma única credencial para fazer ambos os fluxos de "[Esqueci a senha](Esqueci-a-Senha-com-Gmail)" e "Logins dos Usuários"
+- Nas primeiras partes desse passo a passo são bem parecidas com o serviço de "[Esqueci a senha](Esqueci-a-Senha-com-Gmail)"
 
 ### **Criar Credenciais OAuth 2.0**
    1. No menu de navegação, vá para **APIs & Services > Credentials** (Credenciais).
