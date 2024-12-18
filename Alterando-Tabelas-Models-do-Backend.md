@@ -21,3 +21,15 @@ Este projeto utiliza o TypeORM para gerenciar evoluções de esquema do banco de
 
 # Quando usar?
 Toda mudança nas tabelas e nas entidades (Adicionou campo novo, mudaou pra nullable, mudou a relação, criou um index)
+
+
+# Como roda meu banco a partir das migrations?
+Assim mané:
+` npx typeorm migration:run -d ./dist/Infrastructure/config/db.js`
+
+Antes de rodar isso, eu:
+1. dei um `npm run build`
+2. a partir de qualquer pasta rodei esse comando
+
+
+Se voce ja tem o BD criado, recomendo apagar e rodar dnv.
