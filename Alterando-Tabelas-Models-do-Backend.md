@@ -15,5 +15,9 @@ Este projeto utiliza o TypeORM para gerenciar evoluções de esquema do banco de
 3. **Gerar a Migração**
    Crie uma nova migração baseada nas alterações realizadas:
    ```bash
-   npx typeorm migration:generate ./src/Infrastructure/migrations/NomeDaSuaMigration -d backend/dist/Infrastructure/config/db.js`
+   npx typeorm migration:create ./src/migrations/NomeDaMigração
    ```
+
+
+# Quando usar?
+Toda mudança nas tabelas e nas entidades (Adicionou campo novo, mudaou pra nullable, mudou a relação, criou um index)
