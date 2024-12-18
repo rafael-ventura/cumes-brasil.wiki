@@ -2,7 +2,7 @@
 
 Navegue:
 
-
+* [A](https://github.com/rafael-ventura/cumes-brasil/wiki/N%C3%A3o-quero-rodar-o-pipeline-do-front-ou-do-back/_edit)
 * [Ideias Para o Futuro](https://github.com/rafael-ventura/cumes-brasil/wiki/Ideias-Para-o-Futuro)
 * [Protótipo das Telas](Protótipo-das-Telas)
 * [Atas Reuniões](https://github.com/rafael-ventura/cumes-brasil/wiki/Atas-Reuni%C3%B5es)
