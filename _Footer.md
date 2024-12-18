@@ -3,6 +3,6 @@
 
 ***
 
-TODA SEGUNDA - **20 HORAS**
+TODA Terça- **20 HORAS**
 
 ***
